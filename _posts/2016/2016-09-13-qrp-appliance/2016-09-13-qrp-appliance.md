@@ -16,4 +16,4 @@ A QRP Appliance comes to live. It contains:
 - American Morse Paddle
 - Power Poles
 
-![Picture of the Prototype](appliance.png)
+![Picture of the Prototype](appliance.jpg)

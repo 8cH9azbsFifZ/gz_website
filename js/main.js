@@ -4,35 +4,38 @@ sitemap:
   exclude: 'yes'
 ---
 
-$(document).ready(function () {
-  $('a.blog-button').click(function (e) {
-    if ($('.panel-cover').hasClass('panel-cover--collapsed')) return
-    currentWidth = $('.panel-cover').width()
-    if (currentWidth < 960) {
-      $('.panel-cover').addClass('panel-cover--collapsed')
-      $('.content-wrapper').addClass('animated slideInRight')
+document.addEventListener('DOMContentLoaded', function () {
+  var cover = document.querySelector('.panel-cover')
+  var content = document.querySelector('.content-wrapper')
+  var nav = document.querySelector('.navigation-wrapper')
+  var button = document.querySelector('.btn-mobile-menu')
+  var icon = document.querySelector('.btn-mobile-menu__icon')
+
+  function setMenu (open) {
+    nav.classList.toggle('visible', open)
+    icon.classList.toggle('fa-bars', !open)
+    icon.classList.toggle('fa-times', open)
+    button.setAttribute('aria-expanded', String(open))
+  }
+
+  var path = window.location.pathname
+  var isHome = path === '{{ site.baseurl }}/' || path === '{{ site.baseurl }}/index.html'
+  if (!isHome || window.location.hash === '#blog') {
+    cover.classList.add('panel-cover--collapsed')
+  }
+
+  button.addEventListener('click', function () {
+    setMenu(!nav.classList.contains('visible'))
+  })
+
+  document.querySelector('a.blog-button').addEventListener('click', function () {
+    setMenu(false)
+    if (cover.classList.contains('panel-cover--collapsed')) return
+    if (window.innerWidth <= 960) {
+      content.classList.add('animated', 'slideInRight')
     } else {
-      $('.panel-cover').css('max-width', currentWidth)
-      $('.panel-cover').animate({'max-width': '530px', 'width': '40%'}, 400, swing = 'swing', function () {})
+      cover.classList.add('panel-cover--animate')
     }
+    cover.classList.add('panel-cover--collapsed')
   })
-
-  if (window.location.hash && window.location.hash == '#blog') {
-    $('.panel-cover').addClass('panel-cover--collapsed')
-  }
-
-  if (window.location.pathname !== '{{ site.baseurl }}/' && window.location.pathname !== '{{ site.baseurl }}/index.html') {
-    $('.panel-cover').addClass('panel-cover--collapsed')
-  }
-
-  $('.btn-mobile-menu').click(function () {
-    $('.navigation-wrapper').toggleClass('visible animated bounceInDown')
-    $('.btn-mobile-menu__icon').toggleClass('icon-list icon-x-circle animated fadeIn')
-  })
-
-  $('.navigation-wrapper .blog-button').click(function () {
-    $('.navigation-wrapper').toggleClass('visible')
-    $('.btn-mobile-menu__icon').toggleClass('icon-list icon-x-circle animated fadeIn')
-  })
-
 })

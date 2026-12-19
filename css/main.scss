@@ -63,3 +63,35 @@ pre.highlight code,
   border: 0px solid #fff;
   border-radius:100%;
 }
+
+@media all and (min-width: 961px) {
+  .panel-cover--collapsed {
+    width: min(40%, 530px);
+    max-width: none;
+  }
+  .panel-cover--animate {
+    transition: width .4s ease;
+  }
+}
+
+.btn-mobile-menu {
+  border-width: 0 0 1px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.btn-mobile-menu__icon {
+  top: 0;
+  font-size: 24px;
+}
+
+.cover-privacy {
+  clear: both;
+  margin: 0;
+  padding-top: 1em;
+  font-size: 12px;
+}
+
+.cover-privacy a {
+  color: #fff;
+}

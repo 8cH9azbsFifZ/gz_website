@@ -13,4 +13,4 @@ The information available on the web may be misleading: the jumper enumeration i
 
 I have summarized the information on how to enable all-band TRX on the FT 817 ND in the picture below.
 
-![Bild](bild.png)
+![Bild](bild.jpg)

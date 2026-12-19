@@ -59,7 +59,7 @@ $cmd = $cmd." center -composite ".$img;
 (1) Biometrische Richtlinien für Paßphotos:[http://www.bundesdruckerei.de/de/service/service_buerger/buerger_persdok/persdok_epassMstr.html](http://www.bundesdruckerei.de/de/service/service_buerger/buerger_persdok/persdok_epassMstr.html)
 
 
-![](vorlage.png)
+![Vorlage für das Passbild](97e92-vorlage.png)
 
 
 

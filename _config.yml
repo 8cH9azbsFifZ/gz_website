@@ -1,9 +1,7 @@
 # Site settings
 title: Dr. Gerolf Ziegenhain
 description: 'Director Planning and Innovation, DFS'
-#url: 'https://g.ziegenhain.com'
-url: 'file:///Users/gerolfziegenhain/src/g.ziegenhain.com/_site/'
-#baseurl: 'file:///Users/gerolfziegenhain/src/g.ziegenhain.com/_site/'
+url: 'https://g.ziegenhain.com'
 baseurl: ''
 # google_analytics: 'UA-XXXXXX-X'
 # disqus_shortname: 'your-disqus-name'
@@ -25,6 +23,7 @@ defaults:
         layout: 'post'
 
 # Build settings
+timezone: UTC  # keeps post URLs independent of the build machine
 destination: _site
 paginate: 10
 permalink: /:year-:month-:day-:title.html
@@ -47,7 +46,7 @@ plugins:
  - jekyll-scholar
  - jekyll-include-cache
 
-exclude: ['README.md', 'Makefile', 'Gemfile', 'Gemfile.lock', "bundles", "build.sh"]
+exclude: ['README.md', 'Makefile', 'Gemfile', 'Gemfile.lock', "bundles", "build.sh", "vendor", "g.ziegenhain.com.code-workspace"]
 
 scholar:
   style: apa
