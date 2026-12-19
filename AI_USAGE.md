@@ -38,10 +38,11 @@ Anpassbar: `git config ai-tokens.effort-factor`, `ai-tokens.rate-{code,tests,doc
 
 | Commits | Calls | Input | Cached | Output | AIU | Std. ohne KI |
 |--:|--:|--:|--:|--:|--:|--:|
-| 1 | 11 | 1954217 | 1889528 | 20824 |  | 8.2 |
+| 2 | 43 | 8857386 | 8735070 | 45699 |  | 22.5 |
 
 ## Commits
 
 | ID | Datum | Betreff | Agent/Modell(e) | Calls | Input | Cached | Output | AIU | Zeilen c/t/d/k/− | Std. ohne KI |
 |---|---|---|---|--:|--:|--:|--:|--:|---|--:|
 | e01f9329 | 2026-12-19T13:23+01:00 | Privacy, speed and correct URLs [skip ci] | claude-code/claude-opus-5-5 | 11 | 1954217 | 1889528 | 20824 |  | 80/0/139/7/63 | 8.2 |
+| 8c602016 | 2026-12-19T14:53+01:00 | (offen) | claude-code/claude-opus-5-5 | 32 | 6903169 | 6845542 | 24875 |  | 189/0/35/4/238 | 14.3 |

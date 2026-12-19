@@ -1,6 +1,6 @@
 # Site settings
 title: Dr. Gerolf Ziegenhain
-description: 'Director Planning and Innovation, DFS'
+description: 'Director Innovation and Planning, DFS'
 url: 'https://g.ziegenhain.com'
 baseurl: ''
 # google_analytics: 'UA-XXXXXX-X'
@@ -21,11 +21,11 @@ defaults:
       type: 'posts'
     values:
         layout: 'post'
+        robots: 'noindex'  # blog is an archive, reachable but not indexed
 
 # Build settings
 timezone: UTC  # keeps post URLs independent of the build machine
 destination: _site
-paginate: 10
 permalink: /:year-:month-:day-:title.html
 
 markdown: kramdown
@@ -42,7 +42,6 @@ kramdown:
   hard_wrap: false
 
 plugins: 
- - jekyll-paginate
  - jekyll-scholar
  - jekyll-include-cache
 

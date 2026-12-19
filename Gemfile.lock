@@ -94,7 +94,6 @@ GEM
     jekyll-figure (0.2.0)
     jekyll-include-cache (0.3.2)
       jekyll (>= 3.7, < 5.0)
-    jekyll-paginate (1.1.0)
     jekyll-postfiles (3.1.0)
       jekyll (>= 3.8.6, < 5)
     jekyll-sass-converter (3.1.0)
@@ -207,7 +206,6 @@ DEPENDENCIES
   jekyll (~> 4.4)
   jekyll-figure
   jekyll-include-cache
-  jekyll-paginate
   jekyll-postfiles
   jekyll-scholar
   jekyll-sitemap
@@ -255,7 +253,6 @@ CHECKSUMS
   jekyll (4.4.1) sha256=4c1144d857a5b2b80d45b8cf5138289579a9f8136aadfa6dd684b31fe2bc18c1
   jekyll-figure (0.2.0) sha256=5493eed2440c064fa47f4ffe9a2665aeefc226d9c49939e8f7678cac2206a2e1
   jekyll-include-cache (0.3.2) sha256=43ede7567207b9aaeee3c4eed211b54bf52e35dd8acdfb2c78f4e4964ba06c2d
-  jekyll-paginate (1.1.0) sha256=880aadf4b02529a93541d508c5cbb744f014cbfc071d0263a31f25ec9066eb64
   jekyll-postfiles (3.1.0) sha256=315eb9c79e69953a7721c7b02b3370a499fac2479bc42f21ae25336339061651
   jekyll-sass-converter (3.1.0) sha256=83925d84f1d134410c11d0c6643b0093e82e3a3cf127e90757a85294a3862443
   jekyll-scholar (7.3.0) sha256=d912e60aa5ab342fb4322772f02674152e2799375612a2aa5f9b2228728fd09b

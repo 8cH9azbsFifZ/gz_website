@@ -1,6 +1,7 @@
 ---
 layout: page
-title: Datenschutz
+title: Privacy (Datenschutz)
+lang: de
 permalink: /datenschutz.html
 ---
 
