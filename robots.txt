@@ -1,1 +1,1 @@
-Sitemap: file:///Users/gerolfziegenhain/src/g.ziegenhain.com/_site//sitemap.xml
+Sitemap: https://g.ziegenhain.com/sitemap.xml
